@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#1E2029</color>
+    <color name="bkk_blue">#8FA4FF</color>
+    <color name="bkk_blue_light">#283052</color>
+    <color name="bkk_orange">#F59E0B</color>
+    <color name="bkk_red">#F87171</color>
+    <color name="bg_page">#121318</color>
+    <color name="text_main">#E6E8F0</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="placeholder">#2D303E</color>
+</resources>
